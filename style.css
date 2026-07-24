@@ -1,0 +1,31 @@
+body{
+    border-style:none;
+    border-color: #C0C0C0;
+    background-color: #c9d3ff;
+
+}
+#sample_logo{
+    width:70px;
+    margin:5px;
+    border-radius:10px;
+    box-shadow:1px 1px 1px #000000;
+}
+
+#top_page{
+    width:2000px;
+    height:50px;
+    background-color: #4f4069;
+    box-shadow:4px 2px 4px #000000;
+}
+
+#mainbg{
+    margin-top: 40px;
+    margin-right:auto;
+    margin-left:auto;
+    border-radius:6px;
+    width:1800px;
+    height:850px;
+    text-align:center;
+    background-color:#FFFFFF;
+    box-shadow:3px 3px 6px #000000;
+    color:#161717;}
